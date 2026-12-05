@@ -75,14 +75,14 @@ SettingsService.init(defaults: UserDefaults? = .standard, ubiquitous: NSUbiquito
 
 Stored locally in `UserDefaults`.
 
-How to handle privacy requirements is open, see [TODO-5](docs/todo/todos.md).
+How to handle privacy requirements is open, see [privacy-requirements](docs/todo/privacy-requirements/).
 
 
 ### .ubiquitous
 
 Stored in iCloud using `NSUbiquitousKeyValueStore`. 
 
-If iCloud is unavailable, `NSUbiquitousKeyValueStore` stores values locally as a fallback — `SettingsService` is not involved in that fallback. A warning is only logged if no store is registered for the scope at all. Handling this case is open, see [TODO-2](docs/todo/todos.md).
+If iCloud is unavailable, `NSUbiquitousKeyValueStore` stores values locally as a fallback — `SettingsService` is not involved in that fallback. A warning is only logged if no store is registered for the scope at all. Handling this case is open, see [icloud-unavailable](docs/todo/icloud-unavailable/).
 
 > To use NSUbiquitousKeyValueStore, you must distribute your app through the App Store or Mac App Store, and you must request the com.apple.developer.ubiquity-kvstore-identifier entitlement in your Xcode project.
 [NSUbiquitousKeyValueStore Documentation](https://developer.apple.com/documentation/foundation/nsubiquitouskeyvaluestore#)
